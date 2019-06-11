@@ -17,11 +17,11 @@ Check it here: https://github.com/rubyzhou2014/PlayWithBear/commit/660d07ea7ed3d
 The basic idea of Bear is to execute the build process first(eg. run make command), then parse the execution record, and extract the command, flags, and files at last. 
  
 # Intel Fortran Compiler Installation
-Download the package from https://software.intel.com/en-us/fortran-compilers/choose-download
-Follow the instruction https://software.intel.com/sites/default/files/managed/17/53/parallel-studio-xe-2018-install-guide-linux.pdf
-After the installation, go to <install_dir>/documentation_2018/en/ps2018/getstart_*.htm to check how to install Fortran compiler. 
+* Download the package from https://software.intel.com/en-us/fortran-compilers/choose-download
+* Follow the instruction https://software.intel.com/sites/default/files/managed/17/53/parallel-studio-xe-2018-install-guide-linux.pdf
+* After the installation, go to <install_dir>/documentation_2018/en/ps2018/getstart_*.htm to check how to install Fortran compiler. 
 
 # PGI compiler Installation
-Download the package: https://www.pgroup.com/products/community.htm
-Follow the instruction here: https://www.pgroup.com/resources/docs/18.4/x86/pgi-install-guide/index.htm#install-linux-pgi
+* Download the package: https://www.pgroup.com/products/community.htm
+* Follow the instruction here: https://www.pgroup.com/resources/docs/18.4/x86/pgi-install-guide/index.htm#install-linux-pgi
 
