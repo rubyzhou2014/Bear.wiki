@@ -38,16 +38,15 @@ Install LLVM tutorial: https://xiaozhuanlan.com/topic/3169254807
     svn co http://llvm.org/svn/llvm-project/llvm/trunk llvm
     #download clang under the tools directory: 
     cd llvm/tools
-
-svn co http://llvm.org/svn/llvm-project/cfe/trunk clang
-* download compiler-rt，libcxx，libcxxabi under the projects directory
-cd ../projects
-svn co http://llvm.org/svn/llvm-project/compiler-rt/trunk compiler-rt
-svn co http://llvm.org/svn/llvm-project/libcxx/trunk libcxx
-svn co http://llvm.org/svn/llvm-project/libcxxabi/trunk libcxxabi
-* download extra tools under the clang tools directory
-cd ../tools/clang/tools
-svn co http://llvm.org/svn/llvm-project/clang-tools-extra/trunk extra
+    svn co http://llvm.org/svn/llvm-project/cfe/trunk clang
+    #download compiler-rt，libcxx，libcxxabi under the projects directory
+    cd ../projects
+    svn co http://llvm.org/svn/llvm-project/compiler-rt/trunk compiler-rt
+    svn co http://llvm.org/svn/llvm-project/libcxx/trunk libcxx
+    svn co http://llvm.org/svn/llvm-project/libcxxabi/trunk libcxxabi
+    #download extra tools under the clang tools directory
+    cd ../tools/clang/tools
+    svn co http://llvm.org/svn/llvm-project/clang-tools-extra/trunk extra
 ### 
 
 
