@@ -27,6 +27,8 @@ The basic idea of Bear is to execute the build process first(eg. run make comman
 * Download the package: https://www.pgroup.com/products/community.htm
 * Follow the instruction here: https://www.pgroup.com/resources/docs/18.4/x86/pgi-install-guide/index.htm#install-linux-pgi
 
+***
+
 # CI tests
 ## Travis CI tutorial
 https://docs.travis-ci.com/user/tutorial/
@@ -60,15 +62,3 @@ Details are shown as below:
     cmake -DCMAKE_BUILD_TYPE=Release -DBUILD_SHARED_LIBS=ON -DLLVM_TARGETS_TO_BUILD="AArch64;X86" -G "Unix Makefiles" ..
     make j8
     make install
-
-
-
-
-
-
-
-***
-
-***
-
-***
