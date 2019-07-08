@@ -32,8 +32,9 @@ The basic idea of Bear is to execute the build process first(eg. run make comman
 https://docs.travis-ci.com/user/tutorial/
 ## llvm-lit
 lit is a testing tool provided by LLVM. 
-Install LLVM tutorial: https://xiaozhuanlan.com/topic/3169254807
-### download the required software
+### Install LLVM tutorial link: https://xiaozhuanlan.com/topic/3169254807
+Details are shown as below:
+**Download the required software**
     #download llvm: 
     svn co http://llvm.org/svn/llvm-project/llvm/trunk llvm
     #download clang under the tools directory: 
@@ -47,8 +48,14 @@ Install LLVM tutorial: https://xiaozhuanlan.com/topic/3169254807
     #download extra tools under the clang tools directory
     cd ../tools/clang/tools
     svn co http://llvm.org/svn/llvm-project/clang-tools-extra/trunk extra
-### 
-
+**Compile LLVM**
+    brew install gcc
+    brew install cmake
+    mkdir build
+    cd build
+    cmake -DCMAKE_BUILD_TYPE=Release -DBUILD_SHARED_LIBS=ON -DLLVM_TARGETS_TO_BUILD="AArch64;X86" -G "Unix Makefiles" ..
+    make j8
+    make install
 
 
 
