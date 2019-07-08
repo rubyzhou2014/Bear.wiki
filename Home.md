@@ -34,10 +34,12 @@ https://docs.travis-ci.com/user/tutorial/
 lit is a testing tool provided by LLVM. 
 ### Install LLVM tutorial link: https://xiaozhuanlan.com/topic/3169254807
 Details are shown as below:
+
 **Download the required software**
-     #download llvm: 
-     svn co http://llvm.org/svn/llvm-project/llvm/trunk llvm
-     #download clang under the tools directory: 
+     
+    #download llvm: 
+    svn co http://llvm.org/svn/llvm-project/llvm/trunk llvm
+    #download clang under the tools directory: 
     cd llvm/tools
     svn co http://llvm.org/svn/llvm-project/cfe/trunk clang
     #download compiler-rt，libcxx，libcxxabi under the projects directory
@@ -48,7 +50,9 @@ Details are shown as below:
     #download extra tools under the clang tools directory
     cd ../tools/clang/tools
     svn co http://llvm.org/svn/llvm-project/clang-tools-extra/trunk extra
+
 **Compile LLVM**
+
     brew install gcc
     brew install cmake
     mkdir build
@@ -62,5 +66,9 @@ Details are shown as below:
 
 
 
+
+***
+
+***
 
 ***
