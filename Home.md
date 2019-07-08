@@ -31,22 +31,20 @@ https://docs.travis-ci.com/user/tutorial/
 ## llvm-lit
 lit is a testing tool provided by LLVM. 
 Install LLVM tutorial: https://xiaozhuanlan.com/topic/3169254807
-###download the required software
+### download the required software
 * download llvm: 
 svn co http://llvm.org/svn/llvm-project/llvm/trunk llvm
 * download clang under the tools directory: 
-           cd llvm/tools
-           svn co http://llvm.org/svn/llvm-project/cfe/trunk clang
-
-       * download compiler-rt，libcxx，libcxxabi under the projects directory
-           cd ../projects
-           svn co http://llvm.org/svn/llvm-project/compiler-rt/trunk compiler-rt
-           svn co http://llvm.org/svn/llvm-project/libcxx/trunk libcxx
-           svn co http://llvm.org/svn/llvm-project/libcxxabi/trunk libcxxabi
-
-       * download extra tools under the clang tools directory
-           cd ../tools/clang/tools
-           svn co http://llvm.org/svn/llvm-project/clang-tools-extra/trunk extra
+cd llvm/tools
+svn co http://llvm.org/svn/llvm-project/cfe/trunk clang
+* download compiler-rt，libcxx，libcxxabi under the projects directory
+cd ../projects
+svn co http://llvm.org/svn/llvm-project/compiler-rt/trunk compiler-rt
+svn co http://llvm.org/svn/llvm-project/libcxx/trunk libcxx
+svn co http://llvm.org/svn/llvm-project/libcxxabi/trunk libcxxabi
+* download extra tools under the clang tools directory
+cd ../tools/clang/tools
+svn co http://llvm.org/svn/llvm-project/clang-tools-extra/trunk extra
 ### 
 
 
