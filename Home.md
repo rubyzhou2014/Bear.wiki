@@ -32,8 +32,9 @@ The basic idea of Bear is to execute the build process first(eg. run make comman
 # CI tests
 ## Travis CI tutorial
 https://docs.travis-ci.com/user/tutorial/
-Don't need to install llvm, use python package instead: pip install lit
-_## llvm-lit_
+Don't need to install llvm, use python package instead: 
+     pip install lit
+## _llvm-lit_
 _lit is a testing tool provided by LLVM. _
 _### Install LLVM tutorial link: https://xiaozhuanlan.com/topic/3169254807_
 _Details are shown as below:_
