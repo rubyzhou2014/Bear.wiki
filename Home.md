@@ -32,33 +32,34 @@ The basic idea of Bear is to execute the build process first(eg. run make comman
 # CI tests
 ## Travis CI tutorial
 https://docs.travis-ci.com/user/tutorial/
-## llvm-lit
-lit is a testing tool provided by LLVM. 
-### Install LLVM tutorial link: https://xiaozhuanlan.com/topic/3169254807
-Details are shown as below:
+Don't need to install llvm, use python package instead: pip install lit
+_## llvm-lit_
+_lit is a testing tool provided by LLVM. _
+_### Install LLVM tutorial link: https://xiaozhuanlan.com/topic/3169254807_
+_Details are shown as below:_
 
-**Download the required software**
+_**Download the required software**_
      
-    #download llvm: 
-    svn co http://llvm.org/svn/llvm-project/llvm/trunk llvm
-    #download clang under the tools directory: 
-    cd llvm/tools
-    svn co http://llvm.org/svn/llvm-project/cfe/trunk clang
-    #download compiler-rt，libcxx，libcxxabi under the projects directory
-    cd ../projects
-    svn co http://llvm.org/svn/llvm-project/compiler-rt/trunk compiler-rt
-    svn co http://llvm.org/svn/llvm-project/libcxx/trunk libcxx
-    svn co http://llvm.org/svn/llvm-project/libcxxabi/trunk libcxxabi
-    #download extra tools under the clang tools directory
-    cd ../tools/clang/tools
-    svn co http://llvm.org/svn/llvm-project/clang-tools-extra/trunk extra
+    _#download llvm: _
+    _svn co http://llvm.org/svn/llvm-project/llvm/trunk llvm_
+    _#download clang under the tools directory: _
+    _cd llvm/tools_
+    _svn co http://llvm.org/svn/llvm-project/cfe/trunk clang_
+    _#download compiler-rt，libcxx，libcxxabi under the projects directory_
+    _cd ../projects_
+    _svn co http://llvm.org/svn/llvm-project/compiler-rt/trunk compiler-rt_
+    _svn co http://llvm.org/svn/llvm-project/libcxx/trunk libcxx_
+    _svn co http://llvm.org/svn/llvm-project/libcxxabi/trunk libcxxabi_
+    _#download extra tools under the clang tools directory_
+    _cd ../tools/clang/tools_
+    _svn co http://llvm.org/svn/llvm-project/clang-tools-extra/trunk extra_
 
-**Compile LLVM**
+_**Compile LLVM**_
 
-    brew install gcc
-    brew install cmake
-    mkdir build
-    cd build
-    cmake -DCMAKE_BUILD_TYPE=Release -DBUILD_SHARED_LIBS=ON -DLLVM_TARGETS_TO_BUILD="AArch64;X86" -G "Unix Makefiles" ..
-    make j8
-    make install
+    _brew install gcc_
+    _brew install cmake_
+    _mkdir build_
+    _cd build_
+    _cmake -DCMAKE_BUILD_TYPE=Release -DBUILD_SHARED_LIBS=ON -DLLVM_TARGETS_TO_BUILD="AArch64;X86" -G "Unix Makefiles" .._
+    _make j8_
+    _make install_
