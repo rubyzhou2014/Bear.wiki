@@ -35,6 +35,22 @@ https://docs.travis-ci.com/user/tutorial/
 Don't need to install llvm, use python package instead: 
      
     pip install lit
+
+## Several useful commands/configuration
+
+    //A set of features that can be used in XFAIL, REQUIRES, and UNSUPPORTED directives.
+    available_features 
+    //For lit test formats which substitute variables into a test script, the list of substitutions to perform. Used by: ShTest. ShTest is a test runner.
+    substitutions
+
+## Other useful resources
+
+https://medium.com/@kitasuke/writing-test-code-using-lit-for-swift-compiler-4eece6a32f22
+     
+
+
+
+
 ## _llvm-lit_
 _lit is a testing tool provided by LLVM. _
 _### Install LLVM tutorial link: https://xiaozhuanlan.com/topic/3169254807_
