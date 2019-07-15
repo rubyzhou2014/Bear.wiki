@@ -46,6 +46,7 @@ Don't need to install llvm, use python package instead:
 ## Other useful resources
 
 https://medium.com/@kitasuke/writing-test-code-using-lit-for-swift-compiler-4eece6a32f22
+https://www.atlassian.com/git/tutorials/making-a-pull-request
      
 
 
